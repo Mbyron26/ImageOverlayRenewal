@@ -1,4 +1,11 @@
 {
+  "ImageOptions": "Image Options",
+  "OpenImageDirectory": "Open Image Directory",
+  "OpenDirectory": "Open Directory",
+  "ImageDirectory": "Image Directory",
+  "ImageDirectoryDescription": "The directory used by the mod to load image files.",
+  "AutoLoadLastImage": "Automatically Load Last Used Image",
+  "AutoLoadLastImageDescription": "Automatically loads the last used image when loading a game.",
   "ImageLoadingProgress": "Image loading progress",
   "PreserveAspectRatio": "Preserve Aspect Ratio",
   "LoadPngFile": "Please select the png file to load, then press OK to proceed.",
@@ -15,15 +22,12 @@
   "ControlPanel_LoopImage": "Opakovať obrázok",
   "ControlPanel_Opacity": "Nepriehľadnosť",
   "ControlPanel_Position": "Pozícia",
-  "ControlPanel_ReloadTexture": "Znovu načítať textúru",
+  "ReloadImages": "Reload Images",
   "ControlPanel_Rotation": "Rotácia",
-  "ControlPanel_ShowImage": "Zobraziť obrázok",
+  "ShowImage": "Show Image",
   "ControlPanel_SideLength": "Dĺžka strany",
   "ControlPanel_Size": "Veľkosť",
   "ModDescription": "Overlay images on top of the map, allowing you to replicate real city.",
-  "OptionPanel_OpenPNGDirectory": "Otvoriť priečinok PNG",
-  "OptionPanel_PNGFilePath": "Cesta k súboru PNG",
-  "OptionPanel_PNGOptions": "Možnosti PNG",
   "ResetWarning": "Naozaj chcete obnoviť predvolené parametre?",
   "Changelog_v1_8_4_Translation": "Pridaný holandský preklad.",
   "Changelog_v1_8_4_Translation1": "Pridaný kórejský preklad.",
@@ -59,5 +63,7 @@
   "Changelog_v1_11_0_Optimized2": "Removed the default behavior of loading all available images when loading the game, images are now loaded only when manually selected.",
   "Changelog_v1_11_0_Optimized3": "Image loading is now manual and supports selecting individual image files.",
   "Changelog_v1_11_0_Added": "Added the Preserve Aspect Ratio option. For non‑square images, the control now supports both stretching and preserving the original aspect ratio.",
-  "Changelog_v1_11_0_Added1": "Now works in the Asset Editor."
+  "Changelog_v1_11_0_Added1": "Now works in the Asset Editor.",
+  "Changelog_v1_11_1_Fixed": "Fixed an issue where `Preserve Aspect Ratio` was not saved correctly.",
+  "Changelog_v1_11_1_Added": "Added an option to automatically load the last used image when loading a game."
 }

@@ -9,6 +9,41 @@ public static class Translations {
     private static LocalizationSystem Localization => ModSystem.InternalDomain.GetOrCreateSystem<LocalizationSystem>(); 
 
     /// <summary>
+    /// Image Options
+    /// </summary>
+    public static string ImageOptions => Localization.GetString("ImageOptions");
+
+    /// <summary>
+    /// Open Image Directory
+    /// </summary>
+    public static string OpenImageDirectory => Localization.GetString("OpenImageDirectory");
+
+    /// <summary>
+    /// Open Directory
+    /// </summary>
+    public static string OpenDirectory => Localization.GetString("OpenDirectory");
+
+    /// <summary>
+    /// Image Directory
+    /// </summary>
+    public static string ImageDirectory => Localization.GetString("ImageDirectory");
+
+    /// <summary>
+    /// The directory used by the mod to load image files.
+    /// </summary>
+    public static string ImageDirectoryDescription => Localization.GetString("ImageDirectoryDescription");
+
+    /// <summary>
+    /// Automatically Load Last Used Image
+    /// </summary>
+    public static string AutoLoadLastImage => Localization.GetString("AutoLoadLastImage");
+
+    /// <summary>
+    /// Automatically loads the last used image when loading a game.
+    /// </summary>
+    public static string AutoLoadLastImageDescription => Localization.GetString("AutoLoadLastImageDescription");
+
+    /// <summary>
     /// Image loading progress
     /// </summary>
     public static string ImageLoadingProgress => Localization.GetString("ImageLoadingProgress");
@@ -89,9 +124,9 @@ public static class Translations {
     public static string ControlPanel_Position => Localization.GetString("ControlPanel_Position");
 
     /// <summary>
-    /// Reload texture
+    /// Reload Images
     /// </summary>
-    public static string ControlPanel_ReloadTexture => Localization.GetString("ControlPanel_ReloadTexture");
+    public static string ReloadImages => Localization.GetString("ReloadImages");
 
     /// <summary>
     /// Rotation
@@ -99,9 +134,9 @@ public static class Translations {
     public static string ControlPanel_Rotation => Localization.GetString("ControlPanel_Rotation");
 
     /// <summary>
-    /// Show image
+    /// Show Image
     /// </summary>
-    public static string ControlPanel_ShowImage => Localization.GetString("ControlPanel_ShowImage");
+    public static string ShowImage => Localization.GetString("ShowImage");
 
     /// <summary>
     /// Side length
@@ -117,21 +152,6 @@ public static class Translations {
     /// Overlay images on top of the map, allowing you to replicate real city.
     /// </summary>
     public static string ModDescription => Localization.GetString("ModDescription");
-
-    /// <summary>
-    /// Open PNG directory
-    /// </summary>
-    public static string OptionPanel_OpenPNGDirectory => Localization.GetString("OptionPanel_OpenPNGDirectory");
-
-    /// <summary>
-    /// PNG file path
-    /// </summary>
-    public static string OptionPanel_PNGFilePath => Localization.GetString("OptionPanel_PNGFilePath");
-
-    /// <summary>
-    /// PNG Options
-    /// </summary>
-    public static string OptionPanel_PNGOptions => Localization.GetString("OptionPanel_PNGOptions");
 
     /// <summary>
     /// Are you sure you want to reset to the default parameters?
@@ -312,5 +332,15 @@ public static class Translations {
     /// Now works in the Asset Editor.
     /// </summary>
     public static string Changelog_v1_11_0_Added1 => Localization.GetString("Changelog_v1_11_0_Added1");
+
+    /// <summary>
+    /// Fixed an issue where `Preserve Aspect Ratio` was not saved correctly.
+    /// </summary>
+    public static string Changelog_v1_11_1_Fixed => Localization.GetString("Changelog_v1_11_1_Fixed");
+
+    /// <summary>
+    /// Added an option to automatically load the last used image when loading a game.
+    /// </summary>
+    public static string Changelog_v1_11_1_Added => Localization.GetString("Changelog_v1_11_1_Added");
 
 }

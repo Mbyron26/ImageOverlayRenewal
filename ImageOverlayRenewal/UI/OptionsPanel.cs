@@ -47,13 +47,13 @@ internal class OptionsPanel : ToolButtonOptionsPanelBase {
     }
 
     protected override void FillGeneralPage(LiteContainer page) {
-        var pngSection = AddSection(page, Translations.OptionPanel_PNGOptions);
+        var pngSection = AddSection(page, Translations.ImageOptions);
 
-        var filePathTextField = pngSection.AddReadonlyTextField(Translations.OptionPanel_PNGFilePath, null, PngDirectory);
+        var filePathTextField = pngSection.AddReadonlyTextField(Translations.ImageDirectory, Translations.ImageDirectoryDescription, PngDirectory);
         filePathTextField.TextHorizontalAlignment = UIHorizontalAlignment.Left;
         filePathTextField.TextPadding = new EdgeInsets(12, 0, 0, 0);
 
-        pngSection.AddButton(Translations.OptionPanel_OpenPNGDirectory, null, Translations.OptionPanel_OpenPNGDirectory, () => Process.Start(PngDirectory));
+        pngSection.AddButton(Translations.OpenImageDirectory, null, Translations.OpenDirectory, () => Process.Start(PngDirectory));
 
         var radioGroup = pngSection.AddRadioGroup<TextureTransformMode>(Translations.TextureTransformMode, Translations.TextureTransformModeDescription);
         radioGroup.AddOption(TextureTransformMode.FlipVertical, Translations.FlipVertical);
@@ -62,6 +62,8 @@ internal class OptionsPanel : ToolButtonOptionsPanelBase {
         radioGroup.ValueSelectionChanged += v => _modSetting.TransformMode = v;
         radioGroup.BoundRadioButtonList.parent.isEnabled = _domain.ModSystem.CurrentMode == GameMode.MainMenu;
 
+        pngSection.AddToggle(Translations.AutoLoadLastImage, Translations.AutoLoadLastImageDescription, _modSetting.AutoLoadLastImage, v => _modSetting.AutoLoadLastImage = v);
+        
         AddInGameToolButtonSection(page);
     }
 
@@ -69,7 +71,7 @@ internal class OptionsPanel : ToolButtonOptionsPanelBase {
         base.FillKeyBindingPage(page);
         var keyBindingSection = AddSection(page);
         keyBindingSection.AddKeyBinding(_modSetting.ControlPanelToggleKeyBinding, _localizationManager.GetString(LocalizationStrings.ToggleControlPanelHeader), _localizationManager.GetString(LocalizationStrings.ToggleControlPanelDescription));
-        keyBindingSection.AddKeyBinding(_modSetting.ShowImageKeyBinding, Translations.ControlPanel_ShowImage);
+        keyBindingSection.AddKeyBinding(_modSetting.ShowImageKeyBinding, Translations.ShowImage);
         keyBindingSection.AddKeyBinding(_modSetting.LoopImageKeyBinding, Translations.ControlPanel_LoopImage);
     }
 

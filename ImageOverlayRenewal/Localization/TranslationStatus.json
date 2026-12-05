@@ -3,126 +3,126 @@
     "EnglishName": "Arabic",
     "RawLanguageCode": "ar",
     "NormalizedLanguageCode": "ar-SA",
-    "TotalStrings": 61,
-    "TranslatedStrings": 36
+    "TotalStrings": 67,
+    "TranslatedStrings": 31
   },
   {
     "EnglishName": "Czech",
     "RawLanguageCode": "cs",
     "NormalizedLanguageCode": "cs-CZ",
-    "TotalStrings": 61,
-    "TranslatedStrings": 36
+    "TotalStrings": 67,
+    "TranslatedStrings": 31
   },
   {
     "EnglishName": "German",
     "RawLanguageCode": "de",
     "NormalizedLanguageCode": "de-DE",
-    "TotalStrings": 61,
-    "TranslatedStrings": 10
+    "TotalStrings": 67,
+    "TranslatedStrings": 5
   },
   {
     "EnglishName": "Spanish",
     "RawLanguageCode": "es-ES",
     "NormalizedLanguageCode": "es-ES",
-    "TotalStrings": 61,
-    "TranslatedStrings": 21
+    "TotalStrings": 67,
+    "TranslatedStrings": 67
   },
   {
     "EnglishName": "French",
     "RawLanguageCode": "fr",
     "NormalizedLanguageCode": "fr-FR",
-    "TotalStrings": 61,
-    "TranslatedStrings": 8
+    "TotalStrings": 67,
+    "TranslatedStrings": 3
   },
   {
     "EnglishName": "Italian",
     "RawLanguageCode": "it",
     "NormalizedLanguageCode": "it-IT",
-    "TotalStrings": 61,
-    "TranslatedStrings": 12
+    "TotalStrings": 67,
+    "TranslatedStrings": 7
   },
   {
     "EnglishName": "Japanese",
     "RawLanguageCode": "ja",
     "NormalizedLanguageCode": "ja-JP",
-    "TotalStrings": 61,
-    "TranslatedStrings": 14
+    "TotalStrings": 67,
+    "TranslatedStrings": 9
   },
   {
     "EnglishName": "Korean",
     "RawLanguageCode": "ko",
     "NormalizedLanguageCode": "ko-KR",
-    "TotalStrings": 61,
-    "TranslatedStrings": 11
+    "TotalStrings": 67,
+    "TranslatedStrings": 6
   },
   {
     "EnglishName": "Dutch",
     "RawLanguageCode": "nl",
     "NormalizedLanguageCode": "nl-NL",
-    "TotalStrings": 61,
-    "TranslatedStrings": 14
+    "TotalStrings": 67,
+    "TranslatedStrings": 9
   },
   {
     "EnglishName": "Polish",
     "RawLanguageCode": "pl",
     "NormalizedLanguageCode": "pl-PL",
-    "TotalStrings": 61,
-    "TranslatedStrings": 36
+    "TotalStrings": 67,
+    "TranslatedStrings": 31
   },
   {
     "EnglishName": "Portuguese, Brazilian",
     "RawLanguageCode": "pt-BR",
     "NormalizedLanguageCode": "pt-BR",
-    "TotalStrings": 61,
-    "TranslatedStrings": 14
+    "TotalStrings": 67,
+    "TranslatedStrings": 9
   },
   {
     "EnglishName": "Portuguese",
     "RawLanguageCode": "pt-PT",
     "NormalizedLanguageCode": "pt-PT",
-    "TotalStrings": 61,
-    "TranslatedStrings": 36
+    "TotalStrings": 67,
+    "TranslatedStrings": 31
   },
   {
     "EnglishName": "Russian",
     "RawLanguageCode": "ru",
     "NormalizedLanguageCode": "ru-RU",
-    "TotalStrings": 61,
-    "TranslatedStrings": 11
+    "TotalStrings": 67,
+    "TranslatedStrings": 6
   },
   {
     "EnglishName": "Slovak",
     "RawLanguageCode": "sk",
     "NormalizedLanguageCode": "sk-SK",
-    "TotalStrings": 61,
-    "TranslatedStrings": 36
+    "TotalStrings": 67,
+    "TranslatedStrings": 31
   },
   {
     "EnglishName": "Thai",
     "RawLanguageCode": "th",
     "NormalizedLanguageCode": "th-TH",
-    "TotalStrings": 61,
-    "TranslatedStrings": 36
+    "TotalStrings": 67,
+    "TranslatedStrings": 31
   },
   {
     "EnglishName": "Turkish",
     "RawLanguageCode": "tr",
     "NormalizedLanguageCode": "tr-TR",
-    "TotalStrings": 61,
-    "TranslatedStrings": 36
+    "TotalStrings": 67,
+    "TranslatedStrings": 31
   },
   {
     "EnglishName": "Chinese Simplified",
     "RawLanguageCode": "zh-CN",
     "NormalizedLanguageCode": "zh-CN",
-    "TotalStrings": 61,
-    "TranslatedStrings": 61
+    "TotalStrings": 67,
+    "TranslatedStrings": 67
   },
   {
     "EnglishName": "Chinese Traditional",
     "RawLanguageCode": "zh-TW",
     "NormalizedLanguageCode": "zh-TW",
-    "TotalStrings": 61,
-    "TranslatedStrings": 36
+    "TotalStrings": 67,
+    "TranslatedStrings": 31
   }
 ]

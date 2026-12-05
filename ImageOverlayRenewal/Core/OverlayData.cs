@@ -16,7 +16,8 @@ public class OverlayData {
 
     public OverlayData(string name) => Name = name;
 
-    public OverlayData(string name, TileSize size, int sideLength, int positionX, int positionY, float rotation, byte opacity) : this(name) {
+    public OverlayData(string name,bool preserveAspectRatio, TileSize size, int sideLength, int positionX, int positionY, float rotation, byte opacity) : this(name) {
+        PreserveAspectRatio = preserveAspectRatio;
         Size = size;
         SideLength = sideLength;
         PositionX = positionX;
@@ -25,7 +26,7 @@ public class OverlayData {
         Opacity = opacity;
     }
 
-    public OverlayData(string name, TileSize size, int sideLength, int positionX, int positionY, float rotation, byte opacity, Texture2D texture) : this(name, size, sideLength, positionX, positionY, rotation, opacity) => Texture = texture;
+    public OverlayData(string name, bool preserveAspectRatio, TileSize size, int sideLength, int positionX, int positionY, float rotation, byte opacity, Texture2D texture) : this(name, preserveAspectRatio, size, sideLength, positionX, positionY, rotation, opacity) => Texture = texture;
     public OverlayData(string name, Texture2D texture) : this(name) => Texture = texture;
     public OverlayData() { }
 
