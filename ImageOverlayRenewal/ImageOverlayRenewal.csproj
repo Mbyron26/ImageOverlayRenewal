@@ -5,7 +5,7 @@
         <LangVersion>12</LangVersion>
         <Authors>Mbyron26</Authors>
         <Copyright>Copyright © 2022-2026 Mbyron26</Copyright>
-        <Version>1.11.0</Version>
+        <Version>1.11.1</Version>
         <BuildRevision Condition="'$(Configuration)' == 'Stable'">0</BuildRevision>
         <BuildRevision Condition="'$(Configuration)' == 'Beta'">0</BuildRevision>
         <BuildRevision Condition="'$(Configuration)' == 'Alpha'">2000</BuildRevision>

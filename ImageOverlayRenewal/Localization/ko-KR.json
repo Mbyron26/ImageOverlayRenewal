@@ -1,4 +1,11 @@
 {
+  "ImageOptions": "Image Options",
+  "OpenImageDirectory": "Open Image Directory",
+  "OpenDirectory": "Open Directory",
+  "ImageDirectory": "Image Directory",
+  "ImageDirectoryDescription": "The directory used by the mod to load image files.",
+  "AutoLoadLastImage": "Automatically Load Last Used Image",
+  "AutoLoadLastImageDescription": "Automatically loads the last used image when loading a game.",
   "ImageLoadingProgress": "Image loading progress",
   "PreserveAspectRatio": "Preserve Aspect Ratio",
   "LoadPngFile": "Please select the png file to load, then press OK to proceed.",
@@ -15,15 +22,12 @@
   "ControlPanel_LoopImage": "Loop image",
   "ControlPanel_Opacity": "Opacity",
   "ControlPanel_Position": "위치",
-  "ControlPanel_ReloadTexture": "텍스처 다시 불러오기",
+  "ReloadImages": "Reload Images",
   "ControlPanel_Rotation": "회전",
-  "ControlPanel_ShowImage": "이미지 표시",
+  "ShowImage": "Show Image",
   "ControlPanel_SideLength": "측면 길이",
   "ControlPanel_Size": "크기",
   "ModDescription": "Overlay images on top of the map, allowing you to replicate real city.",
-  "OptionPanel_OpenPNGDirectory": "PNG 파일 경로 열기",
-  "OptionPanel_PNGFilePath": "PNG 파일 경로",
-  "OptionPanel_PNGOptions": "PNG 설정",
   "ResetWarning": "Are you sure you want to reset to the default parameters?",
   "Changelog_v1_8_4_Translation": "Added Dutch translation.",
   "Changelog_v1_8_4_Translation1": "Added Korean translation.",
@@ -59,5 +63,7 @@
   "Changelog_v1_11_0_Optimized2": "Removed the default behavior of loading all available images when loading the game, images are now loaded only when manually selected.",
   "Changelog_v1_11_0_Optimized3": "Image loading is now manual and supports selecting individual image files.",
   "Changelog_v1_11_0_Added": "Added the Preserve Aspect Ratio option. For non‑square images, the control now supports both stretching and preserving the original aspect ratio.",
-  "Changelog_v1_11_0_Added1": "Now works in the Asset Editor."
+  "Changelog_v1_11_0_Added1": "Now works in the Asset Editor.",
+  "Changelog_v1_11_1_Fixed": "Fixed an issue where `Preserve Aspect Ratio` was not saved correctly.",
+  "Changelog_v1_11_1_Added": "Added an option to automatically load the last used image when loading a game."
 }

@@ -1,4 +1,11 @@
 {
+  "ImageOptions": "图像选项",
+  "OpenImageDirectory": "打开图像目录",
+  "OpenDirectory": "打开目录",
+  "ImageDirectory": "图片目录",
+  "ImageDirectoryDescription": "模组加载图像文件的目录。",
+  "AutoLoadLastImage": "自动加载上次使用的图像",
+  "AutoLoadLastImageDescription": "加载游戏时自动加载上次使用的图像。",
   "ImageLoadingProgress": "图像加载进度",
   "PreserveAspectRatio": "保持纵横比",
   "LoadPngFile": "请选择要加载的 png 文件，然后按确定继续。",
@@ -15,15 +22,12 @@
   "ControlPanel_LoopImage": "循环图像",
   "ControlPanel_Opacity": "透明度",
   "ControlPanel_Position": "位置",
-  "ControlPanel_ReloadTexture": "刷新文件夹并载入新纹理",
+  "ReloadImages": "重新加载图片",
   "ControlPanel_Rotation": "旋转",
-  "ControlPanel_ShowImage": "显示图像",
+  "ShowImage": "显示图像",
   "ControlPanel_SideLength": "图像边长",
   "ControlPanel_Size": "大小",
   "ModDescription": "在地面覆盖图像，帮助您复刻真实的城市。",
-  "OptionPanel_OpenPNGDirectory": "打开PNG图像文件夹",
-  "OptionPanel_PNGFilePath": "PNG文件所在路径",
-  "OptionPanel_PNGOptions": "PNG 图像选项",
   "ResetWarning": "你确定要重置为默认参数吗？",
   "Changelog_v1_8_4_Translation": "新增了荷兰语翻译。",
   "Changelog_v1_8_4_Translation1": "新增了韩语翻译。",
@@ -59,5 +63,7 @@
   "Changelog_v1_11_0_Optimized2": "移除加载游戏时所有可用图像的默认行为，现在只在手动选择时加载图像。",
   "Changelog_v1_11_0_Optimized3": "图像加载是手动的，支持选择单个图像文件加载。",
   "Changelog_v1_11_0_Added": "添加了保留宽高比选项。对于非正方形图像，现在支持伸展和保留原始宽高比。",
-  "Changelog_v1_11_0_Added1": "现在可以在资产编辑器中工作。"
+  "Changelog_v1_11_0_Added1": "现在可以在资产编辑器中工作。",
+  "Changelog_v1_11_1_Fixed": "修复了 '保留宽高比' 未正确保存的问题。",
+  "Changelog_v1_11_1_Added": "增加了加载游戏时自动加载上次使用的图像的功能。"
 }

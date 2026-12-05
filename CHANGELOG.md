@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.11.1] - 2026-12-05
+- Updated to support game version 1.21.2.
+- Fixed an issue where `Preserve Aspect Ratio` was not saved correctly.
+- Added an option to automatically load the last used image when loading a game.
+
 ## [1.11] - 2026-10-20
 - Improved opacity switching performance for faster and smoother transitions.
 - Opacity settings no longer require applying the opacity value to take effect.
